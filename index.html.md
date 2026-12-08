@@ -66,7 +66,7 @@ Workspace management, release orchestration, gitflow workflows, and build-time u
 
 Documentation plumbing for the IKE Network. Hosts the ike-doc-maven-plugin (ike-doc packaging, AsciiDoc/render pipeline, PDF dispatch), the Koncept AsciiDoc extension, DocBook XSL + fonts, shared doc resources, and the semantic linebreak reformatter. Split from ike-pipeline to resolve the extensions=true reactor-load cycle. See IKE-Network/ike-issues#216.
 
-| Version | 150 |
+| Version | 151 |
 | --- | --- |
 | Site | [ike.network/ike-docs](https://ike.network/ike-docs/)[11] |
 | GitHub | [IKE-Network/ike-docs](https://github.com/IKE-Network/ike-docs)[12] |
@@ -81,6 +81,7 @@ Documentation plumbing for the IKE Network. Hosts the ike-doc-maven-plugin (ike-
 - typst-asciidoc-converter
 - ike-doc-maven-plugin
 - semantic-linebreak-core
+- source-coloring-core
 - semantic-linebreak
 - ike-doc-ingest
 
