@@ -185,7 +185,7 @@ Worked example of the corpus-example pattern — multi-module documentation proj
 
 What every IKE desktop application has the same: the standard menus of its windows, in the screen’s menu bar on macOS with About, Settings and Quit in the app menu, a glyph beside each command, the macOS Window menu with its places for windows, and the About box. Komet, the Kourier Dashboard, Kourier Curator and the IKE Dashboard share it. Depends on JavaFX and the Unicons line set of Ikonli.
 
-| Version | 2 |
+| Version | 3 |
 | --- | --- |
 | Site | [ike.network/ike-desktop](https://ike.network/ike-desktop/)[28] |
 | GitHub | [IKE-Network/ike-desktop](https://github.com/IKE-Network/ike-desktop)[29] |
