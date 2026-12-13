@@ -222,14 +222,29 @@ Organization landing page for IKE Network projects.
 | Site | [ike.network/ike-network-site](https://ike.network/ike-network-site/)[34] |
 | GitHub | [IKE-Network/ike-network-site](https://github.com/IKE-Network/ike-network-site)[35] |
 
+## [#ike-user-guide](#ike-user-guide)IKE User Guide
+
+User help for the IKE applications: one topic library and one assembly per book, built as HTML and packed as Komet help books.
+
+| Version | 1 |
+| --- | --- |
+| Site | [ike.network/ike-user-guide](https://ike.network/ike-user-guide/)[36] |
+| GitHub | [IKE-Network/ike-user-guide](https://github.com/IKE-Network/ike-user-guide)[37] |
+
+#### [#modules_7](#modules_7)Modules
+
+- topics
+- using-komet
+- ike-dashboard
+
 ## [#ike-integration-tests-example](#ike-integration-tests-example)IKE Integration Tests Example
 
 End-to-end smoke tests that exercise the IKE Network release cascade as external consumers would. Each IT case clones the intended usage pattern (doc-only project, java + docs, BOM import, ws:create scaffold) in a fresh Maven environment and asserts that the build succeeds and produces the expected artifacts.
 
 | Version | 26 |
 | --- | --- |
-| Site | [ike.network/integration-tests-example](https://ike.network/integration-tests-example/)[36] |
-| GitHub | [IKE-Network/integration-tests-example](https://github.com/IKE-Network/integration-tests-example)[37] |
+| Site | [ike.network/integration-tests-example](https://ike.network/integration-tests-example/)[38] |
+| GitHub | [IKE-Network/integration-tests-example](https://github.com/IKE-Network/integration-tests-example)[39] |
 
 ## [#ike-project-example](#ike-project-example)IKE Project Example
 
@@ -237,17 +252,17 @@ Example Java project demonstrating IKE documentation pipeline integration with J
 
 | Version | 34 |
 | --- | --- |
-| Site | [ike.network/project-example](https://ike.network/project-example/)[38] |
-| GitHub | [IKE-Network/project-example](https://github.com/IKE-Network/project-example)[39] |
+| Site | [ike.network/project-example](https://ike.network/project-example/)[40] |
+| GitHub | [IKE-Network/project-example](https://github.com/IKE-Network/project-example)[41] |
 
 ## [#ike-workspace-reactor-example](#ike-workspace-reactor-example)IKE Workspace Reactor Example
 
 | Version | 25 |
 | --- | --- |
-| Site | [ike.network/workspace-reactor-example](https://ike.network/workspace-reactor-example/)[40] |
-| GitHub | [IKE-Network/workspace-reactor-example](https://github.com/IKE-Network/workspace-reactor-example)[41] |
+| Site | [ike.network/workspace-reactor-example](https://ike.network/workspace-reactor-example/)[42] |
+| GitHub | [IKE-Network/workspace-reactor-example](https://github.com/IKE-Network/workspace-reactor-example)[43] |
 
-#### [#modules_7](#modules_7)Modules
+#### [#modules_8](#modules_8)Modules
 
 - doc-example
 - project-example
