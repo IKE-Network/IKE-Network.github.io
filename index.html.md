@@ -226,7 +226,7 @@ Organization landing page for IKE Network projects.
 
 User help for the IKE applications: one topic library and one assembly per book, built as HTML and packed as Komet help books.
 
-| Version | 1 |
+| Version | 2 |
 | --- | --- |
 | Site | [ike.network/ike-user-guide](https://ike.network/ike-user-guide/)[36] |
 | GitHub | [IKE-Network/ike-user-guide](https://github.com/IKE-Network/ike-user-guide)[37] |
